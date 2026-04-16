@@ -1,0 +1,22 @@
+{
+  "overview": "A monthly budget tracker that lets you log expenses by category and clearly see where your money goes with visual breakdowns and charts.",
+  "features": [
+    "Log expenses with amount, category, date, and description",
+    "Pre-defined and custom spending categories",
+    "Monthly dashboard with total spending summary",
+    "Donut chart showing spending distribution by category",
+    "Browse and filter expenses by month and category",
+    "Edit and delete individual expenses",
+    "Persistent data storage"
+  ],
+  "category": "productivity",
+  "tags": [
+    "budget",
+    "finance",
+    "expense-tracker",
+    "spending",
+    "personal-finance",
+    "charts"
+  ],
+  "last_updated": "2026-04-16T11:54:03.574Z"
+}

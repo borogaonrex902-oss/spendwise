@@ -1,0 +1,31 @@
+type ExpenseInput = 
+ record {
+   amount: nat;
+   category: text;
+   date: text;
+   description: opt text;
+ };
+type ExpenseId = nat;
+type Expense = 
+ record {
+   amount: nat;
+   category: text;
+   date: text;
+   description: opt text;
+   id: ExpenseId;
+ };
+type CategoryTotal = 
+ record {
+   category: text;
+   count: nat;
+   total: nat;
+ };
+service : {
+  addCustomCategory: (name: text) -> ();
+  addExpense: (input: ExpenseInput) -> (Expense);
+  deleteExpense: (id: ExpenseId) -> (bool);
+  getMonthSummary: (month: int, year: int) -> (vec CategoryTotal) query;
+  listCategories: () -> (vec text) query;
+  listExpensesByMonth: (month: int, year: int) -> (vec Expense) query;
+  updateExpense: (id: ExpenseId, input: ExpenseInput) -> (bool);
+}
